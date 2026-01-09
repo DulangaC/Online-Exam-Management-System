@@ -1,0 +1,118 @@
+@charset "utf-8";
+/* This is the CSS file of index web page */
+
+
+li.header-1
+{
+	float:left;
+}
+li.header-2{
+	float:right;
+}
+.header a
+{
+	display:block;
+	color:black;
+	padding:10px;
+	margin-left:5px;
+	margin-right:5px;
+	text-align:center;
+	text-decoration:none;
+	font-size:15px;
+	
+}
+.header a:hover
+{
+	background-color:#696969;
+	color:black;
+}
+ul.header-1 
+{
+	list-style-type: none;
+	margin:0;
+	padding:0;
+	overflow:auto;
+	background-color:#B8B8B8;
+	font-family:arial;
+}
+
+li.nav-1{
+	float:left;
+}
+li.nav-2{
+	float:right;
+}
+.nav-1 a
+{
+	display:block;
+	color:black;
+	padding:10px;
+	margin-left:5px;
+	margin-right:5px;
+	text-align:center;
+	text-decoration:none;
+	font-size:15px;
+	
+}
+.nav-1 a:hover
+{
+	background-color:#696969;
+	color:black;
+}
+ul.nav-1
+{
+	list-style-type: none;
+	margin:0;
+	padding:0;
+	overflow:auto;
+	background-color:#B8B8B8;
+	font-family:arial;
+}
+.nav-2 input[type=text]{
+	float: right;
+  padding: 5px;
+  margin-top: 8px;
+  margin-right: 8px;
+  border: none;
+  font-size: 11px;
+}
+.main-Logo
+{
+
+  padding-top: 5px;
+  padding-bottom: 5px;
+  margin: 0px;
+  background-color:#700000 ;
+}
+h1
+{
+	text-align:center;
+	color:white;
+	font-family:Garamond;
+	
+}
+
+li.footer1
+{
+	float:left;
+	margin :10px;
+	padding:20px;
+
+	
+}
+ul.footer1
+{
+	list-style-type: none;
+	margin-top:5px;
+	margin-top:5px;
+	padding:5px;
+	overflow:auto;
+	background-color:black;
+	color:#C0C0C0;
+	font-family:arial;
+}
+ul.footer-sub
+{
+	list-style-type: none;
+}
+
